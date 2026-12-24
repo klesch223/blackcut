@@ -82,6 +82,8 @@ figure { margin: 0 }
 .style-card figcaption { position: relative; padding: 20px 23px 24px; background: var(--panel) }
 .style-card figcaption span { font-size: 13px; font-weight: 700; letter-spacing: .12em; color: var(--gold) }
 .style-card h3 { margin-top: 5px; font-size: 28px }
+.team-card img { aspect-ratio: 4 / 3; object-position: center 62% }
+.team-card figcaption p { color: var(--muted); font-size: 17px; margin: 6px 0 0 }
 .gallery { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0,calc((100% - 32px)/3)); gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: var(--radius); overscroll-behavior-inline: contain }
 .gallery::-webkit-scrollbar { display: none }
 .gallery figure { scroll-snap-align: start }
