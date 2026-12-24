@@ -1,13 +1,11 @@
 # BlackCut
 
-Static barber studio demo for GitHub Pages.
+Static barber studio site published through GitHub Pages.
 
-Open `index.html` through a local HTTP server to preview the site. The site uses `styles.css`, `app.js` and locally hosted photographs in `assets/`.
+The site uses `index.html`, `styles.css`, `app.js` and the images in `assets/`. The Pages workflow deploys them on pushes to `main`.
 
-The Pages workflow publishes these files from the repository root on pushes to `main`.
-
-The address, opening hours, prices and barber names are examples. Replace them with actual studio details in `index.html`. The social links currently share the site on Facebook and WhatsApp and open Instagram. Replace them with the studio's official profiles when available.
+The style and service images are cropped from the provided reference screenshots. The storefront is an edited concept image and the interior is an original illustration. Team photos are illustrative. Replace the demo address, hours, prices, staff details and social links with the studio's real information before using the site commercially.
 
 The booking form is a front-end demonstration. It does not send or store requests.
 
-Photo credits and license links are available in the website footer.
+Photo credits for the remaining third-party images are available in the website footer.

@@ -13,14 +13,9 @@
 </head>
 <body>
   <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="7" r="3"/><circle cx="6" cy="17" r="3"/><path d="m8.5 8.5 12 10M8.5 15.5 20.5 5M12 12l1.5-1.3"/></symbol>
-    <symbol id="i-clipper" viewBox="0 0 24 24"><path d="M7 7h10v4l-2 9H9l-2-9zM7 7V4h10v3M9 4V2m3 2V2m3 2V2M10 15h4"/></symbol>
-    <symbol id="i-beard" viewBox="0 0 24 24"><path d="M5 10c0 6 3 10 7 12 4-2 7-6 7-12l-3 3-4-1-4 1zM8 9c2-3 3-3 4-2 1-1 2-1 4 2M9 16l2 3m4-3-2 3"/></symbol>
-    <symbol id="i-comb" viewBox="0 0 24 24"><path d="M3 7h18v5H3zM5 12v5m3-5v5m3-5v5m3-5v5m3-5v5m3-5v5"/></symbol>
     <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 2 2 5-5"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></symbol>
     <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
     <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 21v-8h3l.5-4H14V7c0-1 .4-2 2-2h2V2.5c-1-.3-2-.5-3.5-.5C11.3 2 10 4 10 7v2H7v4h3v8"/></symbol>
     <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
     <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.5-4.8a8.5 8.5 0 1 1 16-4.2zM9 8c0 3 3 6 6 7l1.5-2-2.5-1-1 1c-1.4-.7-2.3-1.6-3-3l1-1-1-2z"/></symbol>
@@ -36,69 +31,76 @@
         <nav aria-label="Hauptnavigation">
           <a href="#services">Leistungen</a><a href="#styles">Styles</a><a href="#team">Team</a><a href="#studio">Studio</a><a href="#contact">Kontakt</a>
         </nav>
-        <button class="button primary book-trigger" type="button"><svg class="icon"><use href="#i-calendar"/></svg><span>Termin buchen</span></button>
+        <button class="button primary book-trigger" type="button"><svg class="icon"><use href="#i-calendar"/></svg> Termin buchen</button>
       </div>
     </div>
   </header>
   <main>
     <section class="hero" id="home">
-      <div class="hero-photo" role="img" aria-label="Beispiel für einen modernen Herren-Fade"></div>
-      <div class="hero-shade"></div>
+      <div class="hero-photo"></div><div class="hero-shade"></div>
       <div class="wrap hero-content">
-        <p class="eyebrow"><span class="line"></span> BLACKCUT BARBER STUDIO</p>
+        <p class="eyebrow"><span class="line"></span> PRECISION. STYLE. CHARACTER.</p>
         <h1>DEIN STYLE.<br><em>DEINE REGELN.</em></h1>
-        <p class="lead">Präzise Schnitte, gepflegte Bärte und ein Style, der zu dir passt. Entdecke unser Barber Studio.</p>
+        <p class="lead">Dein Look, dein Schnitt. Entdecke moderne Styles und präzises Barber-Handwerk bei BLACKCUT.</p>
         <div class="hero-actions">
           <button class="button primary book-trigger" type="button"><svg class="icon"><use href="#i-calendar"/></svg> Jetzt Termin buchen</button>
-          <a class="button glass" href="#services">Leistungen entdecken <svg class="icon"><use href="#i-arrow"/></svg></a>
+          <a class="button glass" href="#services">Leistungen entdecken</a>
         </div>
       </div>
     </section>
-    <div class="highlights wrap" aria-label="Studio Highlights">
-      <div><span>01</span> Individuelle Beratung</div><div><span>02</span> Präzise Konturen</div><div><span>03</span> Moderne Styles</div>
-    </div>
-    <section class="section wrap reveal" id="services">
-      <div class="section-heading"><div><p class="eyebrow">01 / LEISTUNGEN</p><h2>UNSERE <em>SERVICES.</em></h2></div><p>Wähle deinen Service und entdecke die passenden Preise und Zeiten.</p></div>
-      <div class="service-grid">
-        <article class="service-card"><div class="service-top"><svg class="service-icon"><use href="#i-scissors"/></svg><span>01</span></div><h3>HERREN HAARSCHNITT</h3><p>Beratung, individueller Schnitt und Styling mit der Schere.</p><div class="price"><span>45 Min.</span><strong>25 €</strong></div></article>
-        <article class="service-card"><div class="service-top"><svg class="service-icon"><use href="#i-clipper"/></svg><span>02</span></div><h3>MASCHINENSCHNITT</h3><p>Gleichmäßiger Schnitt mit der Haarschneidemaschine.</p><div class="price"><span>30 Min.</span><strong>18 €</strong></div></article>
-        <article class="service-card"><div class="service-top"><svg class="service-icon"><use href="#i-beard"/></svg><span>03</span></div><h3>BART FORMEN</h3><p>Konturen, Länge und Pflege für einen gepflegten Bart.</p><div class="price"><span>30 Min.</span><strong>15 €</strong></div></article>
-        <article class="service-card"><div class="service-top"><svg class="service-icon"><use href="#i-comb"/></svg><span>04</span></div><h3>CUT + BEARD</h3><p>Haarschnitt und Bartpflege zusammen in einem Termin.</p><div class="price"><span>60 Min.</span><strong>35 €</strong></div></article>
-      </div>
-      <p class="fine">Preise und Zeiten sind Beispiele.</p>
-    </section>
-    <section class="section styles-section reveal" id="styles">
-      <div class="wrap">
-        <div class="section-heading"><div><p class="eyebrow">02 / INSPIRATION</p><h2>FINDE DEINEN <em>STYLE.</em></h2></div><p>Beispiele für verschiedene Schnitte. Bring deinen Favoriten zur Beratung mit.</p></div>
+    <div class="texture">
+      <section class="section wrap reveal" id="services">
+        <div class="section-heading"><div><p class="eyebrow">LEISTUNGEN</p><h2>UNSERE <em>SERVICES.</em></h2></div><p>Vom frischen Schnitt bis zur gepflegten Bartlinie. Finde deinen Service.</p></div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-photo"><img src="assets/service-cut.jpg" alt="Haarschnitt mit Schere und Kamm" loading="lazy"></div>
+            <h3>HERREN HAARSCHNITT</h3><p>Persönliche Beratung, Schnitt mit Schere und Kamm und Styling für deinen Alltag.</p>
+            <div class="price"><span>45 Min.</span><strong>25 €</strong></div>
+          </article>
+          <article class="service-card">
+            <div class="service-photo"><img src="assets/service-beard.jpg" alt="Bartkonturen werden mit der Maschine geformt" loading="lazy"></div>
+            <h3>KONTUREN</h3><p>Saubere Übergänge an den Seiten und präzise Linien mit der Maschine.</p>
+            <div class="price"><span>30 Min.</span><strong>18 €</strong></div>
+          </article>
+          <article class="service-card">
+            <div class="service-photo"><img src="assets/service-shave.jpg" alt="Bartpflege mit warmem Rasierschaum" loading="lazy"></div>
+            <h3>BARTPFLEGE</h3><p>In Form bringen, Konturen definieren und den Bart mit Pflege abschließen.</p>
+            <div class="price"><span>30 Min.</span><strong>15 €</strong></div>
+          </article>
+          <article class="service-card">
+            <div class="service-photo"><img src="assets/session.jpg" alt="Barbier beim Styling im Studio" loading="lazy"></div>
+            <h3>CUT + BEARD</h3><p>Haarschnitt und Bartpflege als kompletter Look in einem Termin.</p>
+            <div class="price"><span>60 Min.</span><strong>35 €</strong></div>
+          </article>
+        </div>
+      </section>
+      <section class="section wrap reveal" id="styles">
+        <div class="section-heading"><div><p class="eyebrow">STYLE INSPIRATION</p><h2>FINDE DEINEN <em>STYLE.</em></h2></div><p>Zeig uns deinen Favoriten und wir passen den Schnitt an dein Haar an.</p></div>
         <div class="style-grid">
-          <figure class="style-card"><img src="assets/cut.jpg" alt="Herrenfrisur mit seitlichem Taper und längerem Deckhaar" loading="lazy"><figcaption><span>01 / STYLE</span><h3>CLASSIC TAPER</h3></figcaption></figure>
-          <figure class="style-card"><img src="assets/men.jpg" alt="Herrenfrisur mit hoch gestyltem Deckhaar und kurzen Seiten" loading="lazy"><figcaption><span>02 / STYLE</span><h3>VOLUMEN &amp; FADE</h3></figcaption></figure>
-          <figure class="style-card"><img src="assets/stylefade.jpg" alt="Präziser Fade mit definiertem Scheitel" loading="lazy"><figcaption><span>03 / STYLE</span><h3>HARD PART FADE</h3></figcaption></figure>
+          <figure class="style-card"><img src="assets/look-crop.jpg" alt="Kurzer strukturierter Crop mit gepflegtem Bart" loading="lazy"><figcaption><h3>TEXTURED CROP</h3><p>Kurzer, strukturierter Pony mit weichem Fade. Lässt sich leicht stylen.</p></figcaption></figure>
+          <figure class="style-card"><img src="assets/look-mullet.jpg" alt="Stufiger moderner Mullet mit bewegtem Deckhaar" loading="lazy"><figcaption><h3>MODERN MULLET</h3><p>Lockere Stufen und mehr Länge im Nacken für einen entspannten Look.</p></figcaption></figure>
+          <figure class="style-card"><img src="assets/look-shag.jpg" alt="Längerer schwarzer Layered Shag mit Fransen" loading="lazy"><figcaption><h3>LAYERED SHAG</h3><p>Viel Bewegung durch lange Stufen und einen natürlichen, fransigen Look.</p></figcaption></figure>
         </div>
-      </div>
-    </section>
-    <section class="section wrap reveal" id="team">
-      <div class="section-heading"><div><p class="eyebrow">03 / TEAM</p><h2>UNSERE <em>CREW.</em></h2></div><p>Barbiere bei der Arbeit. Fotos, Namen und Rollen dienen als Beispiele.</p></div>
-      <div class="style-grid">
-        <figure class="style-card team-card"><img src="assets/session.jpg" alt="Barbier beim Styling eines Kunden" loading="lazy"><figcaption><span>DEMO TEAM / 01</span><h3>MAXIM</h3><p>Fade &amp; moderne Schnitte</p></figcaption></figure>
-        <figure class="style-card team-card"><img src="assets/team-studio.jpg" alt="Barbier beim präzisen Haarschnitt am Arbeitsplatz" loading="lazy"><figcaption><span>DEMO TEAM / 02</span><h3>ALEXANDER</h3><p>Klassische Schnitte &amp; Styling</p></figcaption></figure>
-        <figure class="style-card team-card"><img src="assets/team-care.jpg" alt="Barbier bei der Haar- und Bartpflege" loading="lazy"><figcaption><span>DEMO TEAM / 03</span><h3>DANIEL</h3><p>Bartpflege &amp; Details</p></figcaption></figure>
-      </div>
-    </section>
-    <section class="section wrap reveal" id="studio">
-      <div class="section-heading"><div><p class="eyebrow">04 / STUDIO</p><h2>IM <em>STUDIO.</em></h2></div><p>Impressionen aus Barbershops als Inspiration für das Ambiente.</p></div>
-      <div class="gallery" id="gallery" tabindex="0" aria-label="Studio Galerie">
-        <figure><img src="assets/exterior.jpg" alt="Fassade eines Barbershops in Edinburgh" loading="lazy"><figcaption>01 · Außenansicht</figcaption></figure>
-        <figure><img src="assets/chairs.jpg" alt="Barberstuhl und beleuchtetes Schild im Salon" loading="lazy"><figcaption>02 · Barberstuhl</figcaption></figure>
-        <figure><img src="assets/interior.jpg" alt="Arbeitsplatz mit Spiegeln und Ablagen im Salon" loading="lazy"><figcaption>03 · Innenraum</figcaption></figure>
-        <figure><img src="assets/session.jpg" alt="Barbier bei der Arbeit in einem Studio" loading="lazy"><figcaption>04 · Bei der Arbeit</figcaption></figure>
-      </div>
-      <div class="gallery-controls"><p>Seitlich wischen oder blättern</p><div><button class="round" id="prev" aria-label="Vorheriges Bild">←</button><button class="round" id="next" aria-label="Nächstes Bild">→</button></div></div>
-      <p class="fine">Beispielfotos, keine Aufnahmen des tatsächlichen BlackCut Studios.</p>
-    </section>
+      </section>
+      <section class="section wrap reveal" id="team">
+        <div class="section-heading"><div><p class="eyebrow">TEAM</p><h2>UNSERE <em>CREW.</em></h2></div><p>Barbiere mit unterschiedlichen Schwerpunkten. Teamdaten sind Beispiele.</p></div>
+        <div class="style-grid">
+          <figure class="style-card team-card"><img src="assets/session.jpg" alt="Barbier beim Styling" loading="lazy"><figcaption><h3>MAXIM</h3><p>Fade &amp; moderne Schnitte</p></figcaption></figure>
+          <figure class="style-card team-card"><img src="assets/team-studio.jpg" alt="Barbier beim Haarschnitt am Spiegel" loading="lazy"><figcaption><h3>ALEXANDER</h3><p>Klassische Schnitte &amp; Styling</p></figcaption></figure>
+          <figure class="style-card team-card"><img src="assets/team-care.jpg" alt="Barbier bei der Bartpflege" loading="lazy"><figcaption><h3>DANIEL</h3><p>Bartpflege &amp; Details</p></figcaption></figure>
+        </div>
+      </section>
+      <section class="section wrap reveal" id="studio">
+        <div class="section-heading"><div><p class="eyebrow">STUDIO KONZEPT</p><h2>IM <em>STUDIO.</em></h2></div></div>
+        <div class="studio-grid">
+          <figure class="style-card studio-card"><img src="assets/studio-front.jpg" alt="BlackCut Fassade als Designkonzept" loading="lazy"><figcaption><h3>AUẞENANSICHT</h3></figcaption></figure>
+          <figure class="style-card studio-card"><img src="assets/studio-interior.svg" alt="Innenraum-Konzept mit dunklen Holzlamellen, warmen Spiegellichtern und Barberstühlen" loading="lazy"><figcaption><h3>INTERIOR KONZEPT</h3></figcaption></figure>
+        </div>
+      </section>
+    </div>
     <section class="contact-section reveal" id="contact">
       <div class="wrap contact-grid">
-        <div><p class="eyebrow">05 / KONTAKT</p><h2>DEIN STUHL <em>WARTET.</em></h2><p>Wähle deinen Service im Terminfenster.</p><button class="button primary book-trigger" type="button"><svg class="icon"><use href="#i-calendar"/></svg> Termin buchen</button></div>
+        <div><p class="eyebrow">KONTAKT</p><h2>DEIN STUHL <em>WARTET.</em></h2><p>Wähle deinen Service im Terminfenster.</p><button class="button primary book-trigger" type="button"><svg class="icon"><use href="#i-calendar"/></svg> Termin buchen</button></div>
         <div class="contact-card"><h3>STUDIO INFOS</h3><p><svg class="icon"><use href="#i-pin"/></svg> Musterstraße 12<br>77855 Achern</p><p><svg class="icon"><use href="#i-clock"/></svg> Di–Fr 09:00–19:00<br>Sa 09:00–15:00</p><p class="fine">Adresse und Öffnungszeiten sind Platzhalter.</p></div>
       </div>
     </section>
@@ -111,9 +113,7 @@
       <a href="https://wa.me/?text=https%3A%2F%2Fklesch223.github.io%2Fblackcut%2F" target="_blank" rel="noopener noreferrer" aria-label="Über WhatsApp teilen"><svg class="icon"><use href="#i-whatsapp"/></svg></a>
     </div>
     <details class="credits"><summary>Bildnachweise</summary>
-      <p>Frisuren und Arbeitsszene von <a href="https://hairspies.com/">Hair Spies</a> · CC BY 2.0. Quellen auf Wikimedia Commons und Flickr: <a href="https://commons.wikimedia.org/wiki/File:Men%27s_haircut_(51210139991).jpg">Taper</a>, <a href="https://www.flickr.com/photos/hairspies/51211203745/">Volumen</a>, <a href="https://www.flickr.com/photos/hairspies/51210140156/">Fade</a>, <a href="https://commons.wikimedia.org/wiki/File:Barbershop_haircutting_session_(51209426382).jpg">Studio</a>. <a href="https://creativecommons.org/licenses/by/2.0/">Lizenz</a>.</p>
-      <p>Weitere Arbeitsszenen von Nenad Stojković · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Young_men_with_trendy_haircut_at_barber_shop.jpg">Studio</a> und <a href="https://commons.wikimedia.org/wiki/File:Barber_brings_a_haircut_and_beard_to_his_client.jpg">Bartpflege</a>.</p>
-      <p>Außenansicht: Christoph Braun, <a href="https://commons.wikimedia.org/wiki/File:Barber_shop,_Edinburgh,_Scotland,_GB,_IMG_3723_edit.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Innenräume: Tessa Bury, <a href="https://commons.wikimedia.org/wiki/File:Village_Barber_Cutting_Station.jpg">Barberstuhl</a> und <a href="https://commons.wikimedia.org/wiki/File:The_Village_Barber_Interior.jpg">Innenraum</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Bilder für die Website skaliert und zugeschnitten.</p>
+      <p>Hero-Foto über <a href="https://unsplash.com/">Unsplash</a>. Weitere Arbeitsszenen von <a href="https://hairspies.com/">Hair Spies</a> und <a href="https://commons.wikimedia.org/wiki/User:Shixart1985">Nenad Stojković</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Barbershop_haircutting_session_(51209426382).jpg">Styling</a>, <a href="https://commons.wikimedia.org/wiki/File:Young_men_with_trendy_haircut_at_barber_shop.jpg">Studio</a>, <a href="https://commons.wikimedia.org/wiki/File:Barber_brings_a_haircut_and_beard_to_his_client.jpg">Bartpflege</a>.</p>
     </details>
     <p class="fine">© 2026 BlackCut · Demo-Konzept</p>
   </footer>
@@ -124,7 +124,7 @@
       <p class="eyebrow">BLACKCUT / BOOKING</p>
       <h2 id="booking-title">BUCHE DEINEN <em>TERMIN.</em></h2>
       <form id="booking-form">
-        <label>Leistung<select required name="service"><option value="">Leistung wählen</option><option>Herren Haarschnitt · 25 €</option><option>Maschinenschnitt · 18 €</option><option>Bart formen · 15 €</option><option>Cut + Beard · 35 €</option></select></label>
+        <label>Leistung<select required name="service"><option value="">Leistung wählen</option><option>Herren Haarschnitt · 25 €</option><option>Konturen · 18 €</option><option>Bartpflege · 15 €</option><option>Cut + Beard · 35 €</option></select></label>
         <label>Barber<select required name="barber"><option value="">Barber wählen</option><option>Keine Präferenz</option><option>Maxim</option><option>Alexander</option><option>Daniel</option></select></label>
         <div class="form-row"><label>Datum<input type="date" name="date" required></label><label>Uhrzeit<select required name="time"><option value="">Zeit wählen</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option></select></label></div>
         <label>Name<input name="name" autocomplete="name" placeholder="Vor- und Nachname" required></label>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title">
+  <title id="title">BlackCut Studio Innenraum Konzept</title>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#292622"/><stop offset="1" stop-color="#100f0e"/></linearGradient>
+    <linearGradient id="floor" x2=".8" y2="1"><stop stop-color="#35312b"/><stop offset="1" stop-color="#121211"/></linearGradient>
+    <linearGradient id="mirror" x2="1" y2="1"><stop stop-color="#53514b"/><stop offset=".35" stop-color="#252622"/><stop offset=".7" stop-color="#41413a"/><stop offset="1" stop-color="#151615"/></linearGradient>
+    <linearGradient id="leather" x2=".7" y2="1"><stop stop-color="#4d4942"/><stop offset=".35" stop-color="#1b1b19"/><stop offset="1" stop-color="#080908"/></linearGradient>
+    <linearGradient id="metal" x2="1" y2="0"><stop stop-color="#33332f"/><stop offset=".5" stop-color="#b6a387"/><stop offset="1" stop-color="#393831"/></linearGradient>
+    <pattern id="slats" width="13" height="13" patternUnits="userSpaceOnUse"><rect width="13" height="13" fill="#24211e"/><path d="M2 0v13" stroke="#41382d" stroke-width="2"/><path d="M7 0v13" stroke="#151310" stroke-width="3"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+    <g id="station">
+      <rect x="0" y="0" width="166" height="226" rx="20" fill="#e1ae6c" opacity=".65" filter="url(#glow)"/>
+      <rect x="0" y="0" width="166" height="226" rx="20" fill="#c99d62"/>
+      <rect x="4" y="4" width="158" height="218" rx="17" fill="#171715"/>
+      <rect x="9" y="9" width="148" height="208" rx="13" fill="url(#mirror)"/>
+      <path d="M17 25l125 152M17 48l123 151" stroke="#ddd3b6" opacity=".08" stroke-width="8"/>
+      <path d="M-10 237h186l-7 12H-5z" fill="#4a3c2c"/><path d="M-5 249h174v38H-5z" fill="#1b1916"/>
+      <path d="M9 262h142" stroke="#504534"/><path d="M66 266h28" stroke="#a9895f" stroke-width="2"/>
+      <ellipse cx="83" cy="371" rx="47" ry="12" fill="#080807" opacity=".7"/>
+      <ellipse cx="83" cy="365" rx="35" ry="8" fill="url(#metal)"/><path d="M79 319h8v45h-8z" fill="url(#metal)"/>
+      <path d="M43 280q-3-15 10-19h60q13 4 10 19l-7 34H50z" fill="url(#leather)" stroke="#555049" stroke-width="2"/>
+      <rect x="53" y="269" width="60" height="36" rx="9" fill="#252522" stroke="#49463f"/>
+      <path d="M42 304l-7 12 13 6 69 1 13-9-8-10z" fill="url(#leather)" stroke="#504b42" stroke-width="2"/>
+      <path d="M39 291l-7 19m93-19 8 19" stroke="url(#metal)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M49 329l-6 13h78l-6-13" fill="none" stroke="#777063" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="900" height="600" fill="#171614"/>
+  <path d="M0 0h900l-83 82H85z" fill="#161615"/>
+  <path d="M0 0l85 82v318L0 600z" fill="url(#slats)"/>
+  <path d="M900 0l-83 82v318l83 200z" fill="url(#slats)"/>
+  <path d="M85 82h732v318H85z" fill="url(#wall)"/>
+  <path d="M85 82h732v10H85z" fill="#574632"/>
+  <path d="M0 600l85-200h732l83 200z" fill="url(#floor)"/>
+  <g stroke="#70604b" opacity=".34" fill="none">
+    <path d="M450 400L40 600m410-200L190 600m260-200L345 600m105-200l85 200m-85-200l245 200m-245-200l410 200"/>
+    <path d="M61 456h779M37 510h826M16 560h868"/>
+  </g>
+  <g stroke="#e5b97a" stroke-width="4" fill="none" opacity=".8"><path d="M20 12l83 62h694l83-62"/><path d="M125 16h650"/></g>
+  <g stroke="#e5b97a" stroke-width="10" opacity=".22" filter="url(#glow)"><path d="M125 16h650M103 74h694"/></g>
+  <use href="#station" x="125" y="101"/>
+  <use href="#station" x="367" y="101"/>
+  <use href="#station" x="609" y="101"/>
+  <g fill="#352c23"><path d="M310 101h31v219h-31zM551 101h31v219h-31z"/></g>
+  <g stroke="#5d4934" stroke-width="2"><path d="M315 101v219m7-219v219m8-219v219m8-219v219m219-219v219m7-219v219m8-219v219m7-219v219"/></g>
+  <rect x="12" y="565" width="876" height="24" rx="12" fill="#111" opacity=".32"/>
+</svg>

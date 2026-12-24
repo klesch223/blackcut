@@ -6,6 +6,7 @@ window.addEventListener('scroll', () => {
   ticking = true;
   requestAnimationFrame(() => {
     const y = Math.max(0, window.scrollY);
+    header.classList.toggle('scrolled', y > 24);
     if (Math.abs(y - lastY) > 5) {
       header.classList.toggle('hidden', y > 160 && y > lastY);
       lastY = y;
@@ -26,21 +27,6 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
   document.documentElement.classList.add('motion-ready');
 }
-
-const gallery = document.querySelector('#gallery');
-function moveGallery(direction) {
-  const item = gallery.querySelector('figure');
-  const gap = parseFloat(getComputedStyle(gallery).columnGap) || 0;
-  gallery.scrollBy({ left: direction * (item.getBoundingClientRect().width + gap), behavior: 'smooth' });
-}
-document.querySelector('#prev').addEventListener('click', () => moveGallery(-1));
-document.querySelector('#next').addEventListener('click', () => moveGallery(1));
-gallery.addEventListener('keydown', event => {
-  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
-    event.preventDefault();
-    moveGallery(event.key === 'ArrowLeft' ? -1 : 1);
-  }
-});
 
 const dialog = document.querySelector('#booking-dialog');
 const form = document.querySelector('#booking-form');

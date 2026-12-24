@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="460" viewBox="0 0 640 460">
+  <defs>
+    <pattern id="stripe" width="8" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0v12" stroke="#ad8b59" stroke-width="3"/>
+    </pattern>
+    <g id="pole" fill="none" stroke="#ad8b59" stroke-width="1.5">
+      <path d="M9 10V7q0-5 5-5t5 5v3M5 13q0-4 4-4h10q4 0 4 4v2H5z"/>
+      <rect x="7" y="15" width="14" height="31" rx="3" fill="url(#stripe)"/>
+      <path d="M5 46h18v3q0 3-4 3H9q-4 0-4-3zM10 52q0 5 4 5t4-5"/>
+    </g>
+  </defs>
+  <g opacity=".23">
+    <use href="#pole" transform="translate(42 42) rotate(-17) scale(.8)"/>
+    <use href="#pole" transform="translate(350 115) rotate(19) scale(.62)"/>
+    <use href="#pole" transform="translate(575 48) rotate(-12) scale(.68)"/>
+    <use href="#pole" transform="translate(163 310) rotate(15) scale(.7)"/>
+    <use href="#pole" transform="translate(505 340) rotate(-20) scale(.8)"/>
+  </g>
+</svg>
