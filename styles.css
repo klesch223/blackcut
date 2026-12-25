@@ -55,16 +55,6 @@ h2 { font-size: clamp(43px,5.5vw,80px); letter-spacing: -.025em }
 h3 { font-size: 26px }
 .lead { font-size: clamp(19px,1.65vw,24px); color: #e4ded3; max-width: 520px; line-height: 1.5; margin: 24px 0 28px }
 .hero-actions { flex-wrap: wrap; gap: 12px }
-.hero-studio-preview { position: absolute; right: 7%; bottom: 8%; width: clamp(210px,25vw,340px); padding: 10px; border: 1px solid #ffffff38; border-radius: 20px; background: #171615b8; backdrop-filter: blur(18px); box-shadow: 0 12px 35px #0005; transition: transform .35s var(--ease) }
-.hero-studio-preview:hover { transform: translateY(-4px) }
-.preview-images { display: grid; grid-template-columns: 1fr 1fr; gap: 7px }
-.preview-images img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px }
-.preview-label { display: flex; justify-content: space-between; padding: 8px 4px 1px; color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: .12em }
-@media (max-width: 850px) {
-  .hero { flex-direction: column; align-items: stretch; justify-content: center }
-  .hero-content { padding-bottom: 24px }
-  .hero-studio-preview { position: relative; right: auto; bottom: auto; width: min(260px,86%); margin: 0 7% 32px }
-}
 .texture { background-color: var(--bg); background-image: url("assets/pole-pattern.svg"); background-repeat: repeat }
 .section { padding-block: clamp(60px,8vw,120px) }
 .section + .section { border-top: 1px solid var(--line) }
@@ -92,8 +82,8 @@ figure { margin: 0 }
 .style-card h3 { font-size: 29px }
 .style-card p { margin: 7px 0 0 }
 .team-card img { aspect-ratio: 3 / 4; object-fit: cover; object-position: center }
-.studio-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; max-width: 740px }
-.studio-card img { aspect-ratio: 3 / 4; object-position: center }
+.studio-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; max-width: 1020px; align-items: start }
+.studio-card img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; object-position: center }
 .contact-section { padding-block: clamp(55px,7vw,100px); background: radial-gradient(ellipse at 85% 0%,#33291c,#1b1915 45%,#151514); border-block: 1px solid var(--line) }
 .contact-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; align-items: center }
 .contact-grid > div > p:not(.eyebrow) { color: var(--muted) }
@@ -163,7 +153,7 @@ form .fine, .form-status { margin: 0 }
   .service-card p, .style-card p { font-size: 15px }
   .price { font-size: 14px }
   .style-grid, .studio-grid, .contact-grid { grid-template-columns: 1fr }
-  .style-card img { aspect-ratio: 3 / 4 }
+  .style-card:not(.studio-card) img { aspect-ratio: 3 / 4 }
   dialog { margin: auto auto 0; width: 100%; max-height: 94dvh }
   .sheet { border-radius: 26px 26px 0 0; max-height: 76dvh; padding: 22px 20px max(22px,env(safe-area-inset-bottom)); transition: max-height .35s var(--ease); animation-name: mobile-in }
   dialog.expanded .sheet { max-height: 94dvh }
