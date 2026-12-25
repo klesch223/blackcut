@@ -34,14 +34,14 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .brand span, em { color: var(--gold); font-style: normal }
 .brand small { display: block; margin-top: 5px; font: 600 10px/1.1 "DM Sans",system-ui,sans-serif; letter-spacing: 2.6px; color: var(--muted) }
 nav, .hero-actions, .socials { display: flex; align-items: center; gap: 22px }
-nav a { display: inline-block; color: #ded8ce; font-size: 16px; transition: color .2s }
-nav a:hover, nav a:focus-visible { color: var(--gold); animation: hop .42s var(--ease) }
-.button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; border: 1px solid transparent; border-radius: 12px; padding: 11px 20px; font-weight: 700; font-size: 16px; line-height: 1.3; transition: background .2s, box-shadow .2s, transform .2s var(--ease) }
-.button:hover, .socials a:hover { animation: hop .42s var(--ease) }
+nav a { display: inline-block; color: #ded8ce; font-size: 16px; transition: color .25s ease, translate .48s cubic-bezier(.22,1.35,.4,1) }
+nav a:hover, nav a:focus-visible { color: var(--gold); translate: 0 -4px }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; border: 1px solid transparent; border-radius: 12px; padding: 11px 20px; font-weight: 700; font-size: 16px; line-height: 1.3; transition: background .25s, box-shadow .3s ease, transform .2s var(--ease), translate .48s cubic-bezier(.22,1.35,.4,1) }
+.button:hover, .socials a:hover { translate: 0 -4px }
+.socials a { transition: translate .48s cubic-bezier(.22,1.35,.4,1) }
 .button:active { transform: scale(.96) }
 .primary { color: #21180d; background: linear-gradient(145deg,#edcf99,#c69a59); box-shadow: inset 0 1px #ffffff65,0 6px 22px #0003 }
 .glass, .socials a { color: var(--text); border: 1px solid #ffffff36; background: linear-gradient(145deg,#ffffff1b,#ffffff05); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px) }
-@keyframes hop { 0%,100% { transform: translateY(0) } 42% { transform: translateY(-5px) } 72% { transform: translateY(1px) } }
 .hero { position: relative; isolation: isolate; overflow: hidden; min-height: 100svh; display: flex; align-items: center; background: #151310 }
 .hero-photo, .hero-shade { position: absolute; inset: 0; z-index: -1 }
 .hero-photo { background: url("assets/hero-original.jpg") center 37% / cover no-repeat }
@@ -64,8 +64,9 @@ h3 { font-size: 26px }
 .service-card, .style-card { overflow: hidden; border: 1px solid #ffffff2b; border-radius: 22px; background: linear-gradient(145deg,#25231f,#191816); box-shadow: 0 10px 28px #0002 }
 .service-card { display: flex; flex-direction: column; padding: 9px 9px 20px; transition: transform .3s var(--ease),border-color .3s }
 .service-card:hover, .style-card:hover { border-color: #d7ad7080; transform: translateY(-4px) }
-.service-photo { aspect-ratio: 1; border-radius: 15px; overflow: hidden; background: #24211d }
+.service-photo { aspect-ratio: 4 / 5; border-radius: 15px; overflow: hidden; background: #24211d }
 .service-photo img, .style-card img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .55s var(--ease) }
+.service-photo img[src$="service-cut-new.png"] { object-fit: contain }
 .service-card:hover img, .style-card:hover img { transform: scale(1.035) }
 .service-card h3, .service-card p, .price { margin-inline: 13px }
 .service-card h3 { margin-top: 20px; font-size: clamp(21px,1.8vw,29px) }
@@ -76,11 +77,11 @@ h3 { font-size: 26px }
 .style-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px }
 figure { margin: 0 }
 .style-card { transition: transform .3s var(--ease),border-color .3s }
-.style-card img { height: auto; aspect-ratio: 1 / 1; object-position: center 35% }
+.style-card img { height: auto; aspect-ratio: 3 / 4; object-fit: contain; object-position: center; background: #24211d }
 .style-card figcaption { padding: 20px 22px 24px; position: relative; background: var(--panel) }
 .style-card h3 { font-size: 29px }
 .style-card p { margin: 7px 0 0 }
-.team-card img { aspect-ratio: 4 / 3; object-position: center 62% }
+.team-card img { aspect-ratio: 3 / 4; object-fit: contain; object-position: center }
 .studio-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 20px }
 .studio-card img { aspect-ratio: 3 / 2; object-position: center }
 .contact-section { padding-block: clamp(55px,7vw,100px); background: radial-gradient(ellipse at 85% 0%,#33291c,#1b1915 45%,#151514); border-block: 1px solid var(--line) }
@@ -152,7 +153,7 @@ form .fine, .form-status { margin: 0 }
   .service-card p, .style-card p { font-size: 15px }
   .price { font-size: 14px }
   .style-grid, .studio-grid, .contact-grid { grid-template-columns: 1fr }
-  .style-card img { aspect-ratio: 4 / 3 }
+  .style-card img { aspect-ratio: 3 / 4 }
   dialog { margin: auto auto 0; width: 100%; max-height: 94dvh }
   .sheet { border-radius: 26px 26px 0 0; max-height: 76dvh; padding: 22px 20px max(22px,env(safe-area-inset-bottom)); transition: max-height .35s var(--ease); animation-name: mobile-in }
   dialog.expanded .sheet { max-height: 94dvh }
