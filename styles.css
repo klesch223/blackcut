@@ -60,13 +60,13 @@ h3 { font-size: 26px }
 .section + .section { border-top: 1px solid var(--line) }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 36px }
 .section-heading > p { max-width: 380px; margin: 0; color: var(--muted); font-size: 18px }
-.service-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px }
+.service-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; max-width: 1020px }
 .service-card, .style-card { overflow: hidden; border: 1px solid #ffffff2b; border-radius: 22px; background: linear-gradient(145deg,#25231f,#191816); box-shadow: 0 10px 28px #0002 }
 .service-card { display: flex; flex-direction: column; padding: 9px 9px 20px; transition: transform .3s var(--ease),border-color .3s }
 .service-card:hover, .style-card:hover { border-color: #d7ad7080; transform: translateY(-4px) }
 .service-photo { aspect-ratio: 3 / 4; border-radius: 15px; overflow: hidden; background: #24211d }
 .service-photo img, .style-card img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .55s var(--ease) }
-.service-photo img { object-fit: contain }
+.service-photo img { object-fit: cover; object-position: center }
 .service-card:hover img, .style-card:hover img { transform: scale(1.035) }
 .service-card h3, .service-card p, .price { margin-inline: 13px }
 .service-card h3 { margin-top: 20px; font-size: clamp(21px,1.8vw,29px) }
@@ -74,16 +74,16 @@ h3 { font-size: 26px }
 .service-card p { margin-top: 10px; margin-bottom: 20px }
 .price { display: flex; justify-content: space-between; align-items: baseline; margin-top: auto; padding-top: 13px; border-top: 1px solid var(--line); color: var(--muted); font-size: 16px }
 .price strong { color: var(--gold); font: 500 26px "Oswald",sans-serif }
-.style-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px }
+.style-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; max-width: 1020px }
 figure { margin: 0 }
 .style-card { transition: transform .3s var(--ease),border-color .3s }
-.style-card img { height: auto; aspect-ratio: 3 / 4; object-fit: contain; object-position: center; background: #24211d }
+.style-card img { height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: center; background: #24211d }
 .style-card figcaption { padding: 20px 22px 24px; position: relative; background: var(--panel) }
 .style-card h3 { font-size: 29px }
 .style-card p { margin: 7px 0 0 }
-.team-card img { aspect-ratio: 3 / 4; object-fit: contain; object-position: center }
-.studio-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 20px }
-.studio-card img { aspect-ratio: 3 / 2; object-position: center }
+.team-card img { aspect-ratio: 3 / 4; object-fit: cover; object-position: center }
+.studio-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; max-width: 740px }
+.studio-card img { aspect-ratio: 3 / 4; object-position: center }
 .contact-section { padding-block: clamp(55px,7vw,100px); background: radial-gradient(ellipse at 85% 0%,#33291c,#1b1915 45%,#151514); border-block: 1px solid var(--line) }
 .contact-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; align-items: center }
 .contact-grid > div > p:not(.eyebrow) { color: var(--muted) }
